@@ -1,13 +1,11 @@
-# Open Console on-line help
-
 This documentation is targeted on developers, hence not translated and brief.
 
-## Aggregators
+# Aggregators
 * [[Account]]
 * (Personal) Identities
 * Group Identities
 
-## Collectables
+# Collectables
 * Proofs by Open Console
 * External proofs
 * Contracts with Services
