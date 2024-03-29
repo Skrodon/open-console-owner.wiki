@@ -10,3 +10,6 @@ This documentation is targeted on developers, hence not translated and brief.
 * External proofs
 * Contracts with Services
 * Definition of Services
+
+# Other
+* Translations
