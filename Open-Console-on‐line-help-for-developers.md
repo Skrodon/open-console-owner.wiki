@@ -1,15 +1,16 @@
 This documentation is targeted on developers, hence not translated and brief.
 
 # Aggregators
+"Aggregators" are structures which manage collectables.
 * [[Account]]
-* (Personal) Identities
-* Group Identities
+* (Personal) [[Identities]]
+* Identity [[Groups]]
 
 # Collectables
-* Proofs by Open Console
+* [[Proofs]] by Open Console
 * External proofs
-* Contracts with Services
-* Definition of Services
+* [[Contracts]] with Services
+* Definition of [[Services]]
 
 # Other
-* Translations
+* [[Translations]]
