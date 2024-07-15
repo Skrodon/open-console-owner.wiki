@@ -8,7 +8,7 @@ The proof data presented has a generic component, and a proof specific component
   "<feature>": "<name>",
   "verified": "<datetime>",
   "expires": "<datetime>",
-  "quality": { '<factor>' => 'value' },
+  "quality": { "<factor>": "<value>" },
   "score": 42
 }
 ```
