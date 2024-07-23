@@ -1,6 +1,6 @@
 # Positioning
 
-[2024-07-22] In the early days of WWW, people visited hand-made websites.  The websites were statically offering text and images.  Later, websites required people to register to get information, or even pay for the information presented.  The evolving technologies made it possible to offer more and more personalized smart behavior of websites, up to the point were website can do everything what desktop applications can do.  They now often run full service.
+[2024-07-22] In the early days of WWW, people visited hand-made websites.  The websites were statically offering text and images.  Later, websites required people to register to get information, or even pay for the information presented.  The evolving technologies made it possible to offer more and more personalized smart behavior by websites: dynamic content.  The progressed up to the point were website can do everything what desktop applications can do: they now often run full service.
 
 There are a few ways to organize the web-based applications (services like internet banking, web-shops, travel information):
 1. take everything from one supplier, like Google or Office365: one login, your personal facts are distributed over all services;
