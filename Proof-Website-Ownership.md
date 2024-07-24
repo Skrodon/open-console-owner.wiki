@@ -8,7 +8,7 @@ To proof website ownership, there are currently three algorithms:
 As all proofs, proofs of website ownership are scored.  In the future, you may be able to change the scoring yourself, but at the moment you have to filter acceptable proofs based on algorithm and standard score.
 
 The proof of the website is based on:
-1. no points when only the website is checked.
+1. no points when only the website url is checked: an unsupported claim.
 2. a score for the website itself (20 points for valid DNSSEC)
 3. a score for the algorithm used (40 points plus 10 points for smaller things)
 
