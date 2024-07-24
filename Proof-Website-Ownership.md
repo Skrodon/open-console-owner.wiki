@@ -46,8 +46,8 @@ The `url_normalized` (`$proof->normalizedURL`) will be biased to lowercase and U
 The DNSSEC related messages can be
 * `NO_DNSSEC`; DNSSEC not in use for the domain in which the website is registered
 * `DNSSEC_SIGNED`; a valid DNSSEC signature was found (good!)
-* `MISSING_DNSSEC_SIGNATURE`: the domain uses DNSSEC, but the records were not signed
-* `DNSSEC_INVALID_SIGNATURE`: the DNSSEC signatures for the records were incorrect (bad!)
+* `MISSING_DNSSEC_SIGNATURE`; the domain uses DNSSEC, but the records were not signed
+* `DNSSEC_INVALID_SIGNATURE`; the DNSSEC signatures for the records were incorrect (bad!)
 
 # Standard for each proof: `study`
 
