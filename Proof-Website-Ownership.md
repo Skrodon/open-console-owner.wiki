@@ -74,7 +74,7 @@ study => {
    "use_https": true,                 # or false: about the website, so trust of communication
 }
 ```
-When `uses_https` is true, it will score 10 points.
+When `use_https` is true, it will score 10 points.
 
 # Algorithm 'html'
 
@@ -87,7 +87,7 @@ study => {
    "use_https": true,                 # or false: about the website, so trust of communication
 }
 ```
-When `uses_https` is true, it will score 10 points.
+When `use_https` is true, it will score 10 points.
 
 # Algorithm 'dns'
 
