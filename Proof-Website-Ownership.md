@@ -69,7 +69,7 @@ The `File` algorithm uses [[RFC8615|https://datatracker.ietf.org/doc/html/rfc861
 
 The `study` data contains an additional
 ```
-study => {
+"study": {
    ...,
    "use_https": true,                 # or false: about the website, so trust of communication
 }
@@ -82,7 +82,7 @@ The `HTML` algorithm adds a `<meta>` record to the front-page of the website.  N
 
 The `study` data contains an additional
 ```
-study => {
+"study": {
    ...,
    "use_https": true,                 # or false: about the website, so trust of communication
 }
@@ -95,9 +95,9 @@ When `use_https` is true, it will score 10 points.
 
 The `study` data contains an additional
 ```
-study => {
+"study": {
    ...,
-   "txt_dnssec": true,                  # or false: about the trust in the zone file
+   "txt_dnssec": true,
 }
 ```
-When `txt_dnssec` is true, it will score 10 points.
+When `txt_dnssec` is true, it will score 10 points.  This expresses whether we have extra trust in the zone file.
