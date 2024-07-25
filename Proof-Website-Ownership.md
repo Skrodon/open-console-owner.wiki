@@ -49,20 +49,6 @@ The DNSSEC related messages can be
 * `MISSING_DNSSEC_SIGNATURE`; the domain uses DNSSEC, but the records were not signed
 * `DNSSEC_INVALID_SIGNATURE`; the DNSSEC signatures for the records were incorrect (bad!)
 
-# Standard for each proof: `study`
-
-Each proof has a `study` block (`$proof->study`) which has collected information about results of the proof attempt.  Per algorithms, some fields are added.  But basically, this is:
-```
-"study": {
-  "algorithm": "dns",                  # or 'file', or 'html'
-  "version":   "20240718",             # the version of the algorithm
-  "verified":  "2024-07-18T08:54:22Z", # when the verification was run
-  "challenge": true,                   # the challenge was accepted
-  ...                                  # more fields per algorithm
-}
-```
-At the moment, none of the above fields are used for the score, although a case can be made to include the age (now-verified) of the proof.
-
 # Algorithm 'file'
 
 The `File` algorithm uses [[RFC8615|https://datatracker.ietf.org/doc/html/rfc8615]] "Well-Known Uniform Resource Identifiers (URIs)", however: the filename has not yet been [[registered at IANA|https://www.iana.org/assignments/well-known-uris/well-known-uris.xhtml]].
