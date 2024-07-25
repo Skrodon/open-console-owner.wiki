@@ -19,6 +19,20 @@ The `verified` tells when this proof got checked.  Field `expires` is optional, 
 
 The `score` is computed from the values in the `study` facts.  A higher number means a better proof. Zero (0) means: the feature is only claimed, not proven in any way. This score computation depends on the proof method used, and includes different factors as listed in the `quality` structure.  You may use your own algorithm to come to a score.  The formular and components can be found in the details below.
 
+## Standard for each proof: `study`
+
+Each proof has a `study` block (`$proof->study`) which has collected information about results of the proof attempt.  Per algorithms, some fields are added.  But basically, this is:
+```
+"study": {
+  "algorithm": "dns",                  # or 'file', or 'html'
+  "version":   "20240718",             # the version of the algorithm
+  "verified":  "2024-07-18T08:54:22Z", # when the verification was run
+  "challenge": true,                   # the challenge was accepted
+  ...                                  # more fields per algorithm
+}
+```
+At the moment, none of the above fields are used for the score, although a case can be made to include the age (now minus verified) of the proof.
+
 # Specific details
 
 * `emailaddr` [[Proof Email Address]]
