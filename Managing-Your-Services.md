@@ -42,9 +42,8 @@ Above diagram does not differ from existing authentication systems, like [[KeyCl
 # Further reading
 Be aware that this page only scratches the surface of the project. Quite a number of components have never been done before, and require standardization and new interface specifications.  To read more details, you could start with:
 
-* Open Console, the main [[Project Overview Website|https://open-console.eu]]
-* Open Console "Owner" website [[Code|https://github.com/Skrodon/open-console-owner]], [[Design/Explain|https://github.com/Skrodon/open-console-owner/wiki]], [[Demo site|https://demo.open-console.eu]]
-* Open Console Connect [[Design|https://github.com/Skrodon/open-console-connect/wiki]] of extended "OpenID" facilities
+* Open Console, the main [[Project Overview Website|https://project.open-console.eu]]
+* Open Console [["Owner" website|https://open-console.eu]], [[Code|https://github.com/Skrodon/open-console-owner]], [[Design/Explain|https://github.com/Skrodon/open-console-owner/wiki]], [[Demo site|https://demo.open-console.eu]]
+* Open Console [[Design|https://github.com/Skrodon/open-console-connect/wiki]] of extended "OpenID" facilities
 * Open Console Tasks proof collector [[Code|https://github.com/Skrodon/open-console-tasks]], [[Details|https://github.com/Skrodon/open-console-connect/wiki]]
-* First Service implementation: Login for OpenWebSearch.EU [[OWLer Crawler Personal Dashboard|https://dashboard.ows.eu/myowler/details/uni-passau.de]] login
-* Second Service implementation: Lethe shared Take-Down request processing [[Design|https://github.com/Skrodon/Lethe/wiki/]]
+* First Service implementation: Lethe shared Take-Down request processing [[Design|https://github.com/Skrodon/Lethe/wiki/]]
